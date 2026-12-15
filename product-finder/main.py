@@ -51,7 +51,12 @@ while True:
         print("You selected: Change price")
 
         name = input("Enter product name: ").lower()
+        While True:
+            try:
         new_price = int(input("Enter new price: "))
+            break
+            except ValueError:
+                print("Invalid Number")
         result = change_price(products, name, new_price)
 
         if result is True:
